@@ -1,28 +1,25 @@
 ---
 title: Caffeine++ - Cocoa Productions
-description: Prenez soin de votre sommeil en suivant votre consommation quotidienne de caféine.
+description: Prenez le contrôle de votre sommeil en suivant votre consommation de caféine.
 hero_alt: Caffeine++ affichant le graphique « Prêt à dormir » et les boissons favorites
 app_store_locale: fr-fr
 app_store_alt: Télécharger dans l’App Store
 health_alt: Compatible avec Apple Santé
-intro: Prenez soin de votre sommeil en suivant votre consommation quotidienne de caféine.
+beta_label: Nouvelle version disponible sur TestFlight
+intro: Prenez le contrôle de votre sommeil en suivant votre consommation de caféine.
 features:
-- Ready to Sleep — suivez votre niveau de préparation au sommeil
-- One Tap Log — enregistrez les portions de vos boissons favorites en un geste
-- Suivez votre consommation de caféine, d’eau, de sucre, de calories, de comprimés et d’alcool
-- Retrouvez toutes vos boissons favorites dans l’app Apple Watch, sans avoir besoin de votre iPhone
-- Synchronisation avec Apple Santé
-- Classez vos boissons par établissement
-- Données stockées localement, aucune télémétrie, aucun test A/B, aucune publicité
-- Développée par une seule personne
-- Une app maintenue depuis plus de 4 ans
-pro_intro: 'Débloquez **Caffeine++ Pro** avec un achat unique à vie :'
+- Sleep Ready — sachez quand votre taux de caféine n’est pas nul, mais assez bas pour vous endormir rapidement
+- Enregistrez votre caféine, eau, sucre, calories, comprimés et alcool dans Apple Santé en un seul geste
+- Une app Apple Watch autonome, sans iPhone
+- Toute entrée enregistrée dans Caffeine++ peut être supprimée d’Apple Santé depuis l’écran Journal des données. Aucun achat intégré requis.
+- Vos données restent sur votre iPhone, aucun suivi, aucune publicité
+- Développée par un développeur indépendant, maintenue depuis quatre ans
+pro_intro: 'Débloquez **Caffeine++ Pro** avec un achat unique, sans engagement.'
 pro_features:
-- Rappels
-- Modification de l’historique et annulation des saisies
-- Importation et exportation des données
-- Partage de votre achat intégré avec votre famille
-- Accès à toutes les fonctionnalités à venir
+- Gardez votre journal à jour avec Reliable Reminders
+- Enregistrez vos boissons dans le passé, ou même dans le futur, avec Coffee Time Machine
+- Gérez votre menu de boissons grâce à l’importation et à l’exportation
+- Achat intégré avec Partage familial
 notes:
 - "🤰 Si vous êtes enceinte, veuillez limiter votre consommation de caféine à 200 mg."
 - "⌚️ L’app Apple Watch nécessite les autorisations Apple Santé pour la synchronisation."

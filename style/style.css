@@ -197,8 +197,108 @@ footer a {
 
 /* Caffeine++ */
 
+.caffeine-home-hero {
+    position: relative;
+}
+
+.caffeine-home-hero .hero-img {
+    display: block;
+}
+
+.caffeine-beta-sticker {
+    --sticker-edge: polygon(
+        50% 0%, 55.87% 5.38%, 62.94% 1.70%, 67.22% 8.43%, 75% 6.70%, 77.39% 14.30%,
+        85.36% 14.64%, 85.70% 22.61%, 93.30% 25%, 91.57% 32.78%, 98.30% 37.06%, 94.62% 44.13%,
+        100% 50%, 94.62% 55.87%, 98.30% 62.94%, 91.57% 67.22%, 93.30% 75%, 85.70% 77.39%,
+        85.36% 85.36%, 77.39% 85.70%, 75% 93.30%, 67.22% 91.57%, 62.94% 98.30%, 55.87% 94.62%,
+        50% 100%, 44.13% 94.62%, 37.06% 98.30%, 32.78% 91.57%, 25% 93.30%, 22.61% 85.70%,
+        14.64% 85.36%, 14.30% 77.39%, 6.70% 75%, 8.43% 67.22%, 1.70% 62.94%, 5.38% 55.87%,
+        0% 50%, 5.38% 44.13%, 1.70% 37.06%, 8.43% 32.78%, 6.70% 25%, 14.30% 22.61%,
+        14.64% 14.64%, 22.61% 14.30%, 25% 6.70%, 32.78% 8.43%, 37.06% 1.70%, 44.13% 5.38%
+    );
+    position: absolute;
+    top: -2.5rem;
+    right: -0.5rem;
+    display: grid;
+    place-items: center;
+    width: 4.625rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    color: #fff;
+    text-decoration: none;
+    transform: rotate(10deg);
+    filter: drop-shadow(0 3px 5px #00132c99);
+}
+
+.caffeine-beta-sticker::before,
+.caffeine-beta-sticker::after {
+    content: "";
+    position: absolute;
+    clip-path: var(--sticker-edge);
+}
+
+.caffeine-beta-sticker::before {
+    inset: 0;
+    background: linear-gradient(145deg, #e0f5ff, #73baff);
+}
+
+.caffeine-beta-sticker::after {
+    inset: 2px;
+    background: linear-gradient(145deg, #0088ff, #0449bf 65%);
+}
+
+.caffeine-beta-sticker-label {
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 76%;
+    aspect-ratio: 1;
+    box-sizing: border-box;
+    border: 3px double #d7efffbd;
+    border-radius: 50%;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    line-height: 1;
+}
+
+.caffeine-beta-sticker:hover {
+    filter: drop-shadow(0 3px 5px #00132c99) brightness(1.12);
+}
+
+.caffeine-beta-sticker:focus-visible {
+    outline: 2px solid #d7efff;
+    outline-offset: 3px;
+}
+
 #caffeineSlogan {
     padding-bottom: 1em;
+}
+
+.caffeine-beta-badge {
+    --caffeine-beta-blue: #0088ff;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    min-height: 44px;
+    box-sizing: border-box;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--caffeine-beta-blue);
+    border-radius: 999px;
+    background-color: var(--caffeine-beta-blue);
+    color: #fff;
+    font-size: 0.9375rem;
+    text-decoration: none;
+}
+
+.caffeine-beta-badge:hover {
+    background-color: #339fff;
+}
+
+.caffeine-beta-badge:focus-visible {
+    outline: 2px solid var(--caffeine-beta-blue);
+    outline-offset: 3px;
 }
 
 .caffeine-media {

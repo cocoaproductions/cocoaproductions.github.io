@@ -1,28 +1,25 @@
 ---
 title: Caffeine++ - Cocoa Productions
-description: Take control of your sleep by tracking your caffeine daily.
+description: Take control of your sleep by tracking caffeine.
 hero_alt: Caffeine++ showing the Ready to Sleep chart and starred drinks
 app_store_locale: en-us
 app_store_alt: Download on the App Store
 health_alt: Works with Apple Health
-intro: Take control of your sleep by tracking your caffeine daily.
+beta_label: New version available from TestFlight
+intro: Take control of your sleep by tracking caffeine.
 features:
-- Ready to Sleep — track your sleep readiness
-- One Tap Log — add your starred drinks portions with one tap
-- Track caffeine, water, sugar, calories, pills, and alcohol
-- Access all your starred drinks through the Apple Watch app, without your iPhone
-- Apple Health syncing
-- Categorise your drinks by venue
-- Local data, zero telemetry, no A/B testing, no ads
-- Made by one person
-- Maintained for 4 years and counting
-pro_intro: 'Unlock **Caffeine++ Pro** with one lifetime purchase:'
+- Sleep Ready — know when caffeine levels are not zero but low enough to fall asleep quickly
+- One tap saves your caffeine, water, sugar, calories, pills, and alcohol to Apple Health
+- iPhone-free Apple Watch app
+- Remove any entry logged in Caffeine++ from Apple Health on the Data Log screen. No in-app purchase required.
+- Your data stays on iPhone, zero tracking, no ads
+- Made by an indie developer, maintained for four years
+pro_intro: 'Unlock **Caffeine++ Pro** with a one-time purchase and no commitment.'
 pro_features:
-- Reminders
-- Edit history (undo)
-- Data import / export
-- Share In-App Purchase with your family
-- Access all upcoming features
+- Keep your Data Log up to date with Reliable Reminders
+- Log drinks in the past or even the future with Coffee Time Machine
+- Own your drinks menu with Import & Export
+- In-App Purchase with Family Sharing
 notes:
 - "🤰 Please limit your caffeine intake to 200 mg if you're pregnant."
 - "⌚️ Apple Watch app requires Apple Health permissions for sync."

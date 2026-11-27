@@ -7,6 +7,7 @@ layout: default
 
 <h1 class="appName">{{ shared.app_name | escape }}</h1>
 <p class="hero" id="caffeineSlogan" lang="en">{{ shared.slogan | escape }}</p>
+<a class="caffeine-beta-badge" href="{{ '/blog/new-version-coming-soon' | relative_url }}" hreflang="en"><span aria-hidden="true">🚀</span> <span>{{ copy.beta_label | escape }}</span></a>
 
 <div class="caffeine-media">
   <img class="screenshot caffeine-hero" src="/images/caffeine-ready-to-sleep.png" alt="{{ copy.hero_alt | escape }}" width="1531" height="2138">
