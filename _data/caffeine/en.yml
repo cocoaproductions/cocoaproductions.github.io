@@ -28,9 +28,9 @@ privacy:
   access_heading: Apple Health access
   access_text: Caffeine++ works best with read and write access to caffeine, water, sugar, and calories data.
   read_heading: Read access
-  read_text: Allows us to display how much coffee you had directly in Caffeine++. We only store this data locally and erase everything older than 1 week. We even can display data you manually enter in Apple Health or data you log through other caffeine trackers from the App Store.
+  read_text: Keep iPhone, Apple Watch and your other apps in sync.
   write_heading: Write access
-  write_text: Allows us to save your data into Apple Health for archiving. You can deny any of the write permissions and rely only on the app storage, however, we store your data locally only for 1 week.
+  write_text: We keep one week of history. Apple Health is for permanent storage.
   summary_heading: Privacy summary
   summary:
   - Caffeine++ can use Apple Health access for storing data and displaying daily summary.
