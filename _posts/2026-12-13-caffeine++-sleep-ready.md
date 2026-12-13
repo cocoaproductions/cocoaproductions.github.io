@@ -18,7 +18,7 @@ The reason this update took me some time is that I wanted to tackle multiple goa
 
 I focused this update on sleep health and longevity. I want to motivate people to drink coffee as early as possible. That's what I do myself. Last year I realised how important sleep is and how taking your sleep seriously can have an impact on longevity. Caffeine is a crucial part of it, as it can disrupt sleep. I found a [study published in the journal *Sleep*](https://academic.oup.com/sleep/article/48/4/zsae230/7815486) and used its findings to inform the Caffeine++ Sleep Ready™ algorithm. It creates a fine-tuned threshold based on your personal body weight. 
 
-Sleep Ready demanded a new chart. The blue line marks the estimated caffeine level below which you may find it easier to fall asleep. That’s the core of my app.
+Sleep Ready demanded a new chart. That’s the core of my app.
 
 <img src="/images/sleep-ready-chart.png" alt="Caffeine++ Sleep Ready chart showing caffeine levels over time" width="302" height="235" style="display: block; max-width: 100%; height: auto; margin: 0 auto;">
 
@@ -33,6 +33,8 @@ I added a basic US menu. I can't trust this to AI, so I had to verify each drink
 ### Why French?
 
 I do like spending time with my family. It's something I appreciate more and more. Working on my apps used to be my number one priority. It's not any more. I realised that spending quality time with family makes me a better creator, as I can focus on things which matter. Not technology, not code — a human connection. We spent time in France on several occasions. This year I am also reading Apple: The First 50 Years by David Pogue, and I learned about one very charismatic Apple executive — Jean-Louis Gassée, who headed Apple’s products division and later became CEO of Be. I just loved reading about this guy. This motivated me to add French localisation to Caffeine++. Even though Xcode makes it SO MUCH easier than in the past, it is still additional work for me, and I don't know whether it was worth my time. If you know French and are reading this, do help me out with the translation. I'd be very pleased.
+
+### Under the hood
 
 Finally, I revised the data model so that real-life portions can be represented perfectly in the app's database, with no conversions necessary. I think of it as the nutrition label on every package, with the amount of liquid added. I call them "portions", and each drink can have an unlimited number of portions. In addition, I made the built-in database read-only, so I can ship updates without worrying about data migrations.
 
