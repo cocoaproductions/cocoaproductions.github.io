@@ -4,8 +4,6 @@ title: "Caffeine++ 3.2 (Sleep Ready)"
 date: 2026-12-13T8:2:45+0000
 ---
 
-### Ten years in the making
-
 It took me ten years to build the Caffeine++ 1.0 I always wanted. I released it yesterday as version 3.2.
 
 The version number is 3.2, but don't let that make you think it's a small update. That's from our GitHub.
