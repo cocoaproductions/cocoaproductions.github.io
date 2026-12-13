@@ -16,7 +16,7 @@ The reason this update took me some time is that I wanted to tackle multiple goa
 
 ### Sleep Ready
 
-I focused this update on sleep health and longevity. I want to motivate people to drink coffee as early as possible. That's what I do myself. Last year I realised how important sleep is and how taking your sleep seriously can have an impact on longevity. Caffeine is a crucial part of it, as it can disrupt sleep. I found a [study published in the journal *Sleep*](https://academic.oup.com/sleep/article/48/4/zsae230/7815486) and used its findings to inform the Caffeine++ Sleep Ready™ algorithm. It creates a fine-tuned threshold for your personal body weight. 
+I focused this update on sleep health and longevity. I want to motivate people to drink coffee as early as possible. That's what I do myself. Last year I realised how important sleep is and how taking your sleep seriously can have an impact on longevity. Caffeine is a crucial part of it, as it can disrupt sleep. I found a [study published in the journal *Sleep*](https://academic.oup.com/sleep/article/48/4/zsae230/7815486) and used its findings to inform the Caffeine++ Sleep Ready™ algorithm. It creates a fine-tuned threshold based on your personal body weight. 
 
 Sleep Ready demanded a new chart. The blue line marks the estimated caffeine level below which you may find it easier to fall asleep. That’s the core of my app.
 
