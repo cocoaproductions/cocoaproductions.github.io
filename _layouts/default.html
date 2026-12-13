@@ -52,6 +52,9 @@
 <footer lang="en">
     <br>
     <br>
+    {% if page.layout == 'caffeine' %}
+    <img class="caffeine-health-badge" src="/images/health-badge.svg" lang="{{ locale }}" alt="{{ localized_copy.health_alt | escape }}" width="165" height="40">
+    {% endif %}
     <p>© 2025 Cocoa Productions Ltd;
     Mac, iPhone, iPad, iOS are trademark of Apple Inc., registered in the U.S. and other countries. 
     This website is not made by, affiliated with, nor endorsed by Apple.

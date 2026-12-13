@@ -5,7 +5,6 @@ hero_alt: Caffeine++ affichant le graphique « Prêt à dormir » et les boisson
 app_store_locale: fr-fr
 app_store_alt: Télécharger dans l’App Store
 health_alt: Compatible avec Apple Santé
-beta_label: Nouvelle version disponible sur TestFlight
 intro: Prenez le contrôle de votre sommeil en suivant votre consommation de caféine.
 features:
 - Sleep Ready — sachez quand votre taux de caféine n’est pas nul, mais assez bas pour vous endormir rapidement
@@ -24,7 +23,7 @@ notes:
 - "🤰 Si vous êtes enceinte, veuillez limiter votre consommation de caféine à 200 mg."
 - "⌚️ L’app Apple Watch nécessite les autorisations Apple Santé pour la synchronisation."
 privacy:
-  heading: Politique de confidentialité (mise à jour le 2 février 2024)
+  heading: Politique de confidentialité (mise à jour le 10 décembre 2026)
   access_heading: Accès à Apple Santé
   access_text: Caffeine++ fonctionne de manière optimale avec un accès en lecture et en écriture aux données de caféine, d’eau, de sucre et de calories.
   read_heading: Accès en lecture
@@ -38,9 +37,5 @@ privacy:
   - Caffeine++ et ses créateurs ne peuvent être tenus responsables des données incorrectes saisies par l’utilisateur dans l’app.
   - Les données saisies par l’utilisateur dans Caffeine++ sont stockées uniquement sur son iPhone et, s’il le souhaite, sur les serveurs d’Apple.
   - Nous pouvons conserver votre adresse e-mail pendant un certain temps si vous nous envoyez une demande d’assistance par e-mail depuis l’app.
-contributions_heading: Contributions de tiers
-contributions:
-- "[Caffeine Informer](https://www.caffeineinformer.com/the-caffeine-database) (données)"
-- "[Icons8](http://icons8.com) (icônes)"
 social_heading: Nous contacter
 social_text: Consultez notre [page de contact](/feedback).

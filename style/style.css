@@ -205,7 +205,7 @@ footer a {
     display: block;
 }
 
-.caffeine-beta-sticker {
+.caffeine-release-sticker {
     --sticker-edge: polygon(
         50% 0%, 55.87% 5.38%, 62.94% 1.70%, 67.22% 8.43%, 75% 6.70%, 77.39% 14.30%,
         85.36% 14.64%, 85.70% 22.61%, 93.30% 25%, 91.57% 32.78%, 98.30% 37.06%, 94.62% 44.13%,
@@ -230,24 +230,24 @@ footer a {
     filter: drop-shadow(0 3px 5px #00132c99);
 }
 
-.caffeine-beta-sticker::before,
-.caffeine-beta-sticker::after {
+.caffeine-release-sticker::before,
+.caffeine-release-sticker::after {
     content: "";
     position: absolute;
     clip-path: var(--sticker-edge);
 }
 
-.caffeine-beta-sticker::before {
+.caffeine-release-sticker::before {
     inset: 0;
     background: linear-gradient(145deg, #e0f5ff, #73baff);
 }
 
-.caffeine-beta-sticker::after {
+.caffeine-release-sticker::after {
     inset: 2px;
     background: linear-gradient(145deg, #0088ff, #0449bf 65%);
 }
 
-.caffeine-beta-sticker-label {
+.caffeine-release-sticker-label {
     z-index: 1;
     display: grid;
     place-items: center;
@@ -262,11 +262,11 @@ footer a {
     line-height: 1;
 }
 
-.caffeine-beta-sticker:hover {
+.caffeine-release-sticker:hover {
     filter: drop-shadow(0 3px 5px #00132c99) brightness(1.12);
 }
 
-.caffeine-beta-sticker:focus-visible {
+.caffeine-release-sticker:focus-visible {
     outline: 2px solid #d7efff;
     outline-offset: 3px;
 }
@@ -275,35 +275,16 @@ footer a {
     padding-bottom: 1em;
 }
 
-.caffeine-beta-badge {
-    --caffeine-beta-blue: #0088ff;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4em;
-    min-height: 44px;
-    box-sizing: border-box;
-    margin-bottom: 1.5rem;
-    padding: 0.5rem 1rem;
-    border: 1px solid var(--caffeine-beta-blue);
-    border-radius: 999px;
-    background-color: var(--caffeine-beta-blue);
-    color: #fff;
-    font-size: 0.9375rem;
-    text-decoration: none;
-}
-
-.caffeine-beta-badge:hover {
-    background-color: #339fff;
-}
-
-.caffeine-beta-badge:focus-visible {
-    outline: 2px solid var(--caffeine-beta-blue);
-    outline-offset: 3px;
+.caffeine-health-badge {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
 }
 
 .caffeine-media {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
     align-items: center;
     gap: 24px;
     margin-bottom: 1em;
@@ -312,37 +293,34 @@ footer a {
 .caffeine-media .screenshot {
     display: block;
     padding-bottom: 0;
-}
-
-.caffeine-hero {
-    flex: 0 1 366px;
     width: 100%;
-    max-width: 366px;
 }
 
 .caffeine-reviews {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     gap: 1em;
-    flex: 0 1 343px;
-    min-width: 0;
-    max-width: 100%;
+    width: 100%;
 }
 
 .caffeine-reviews .screenshot {
-    width: 100%;
+    max-width: 343px;
 }
 
 .caffeine-badges {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
+    align-items: center;
+    text-align: center;
+    padding: 12px 0;
+    max-width: 100%;
 }
 
 .caffeine-store-badge {
     display: block;
-    width: 250px;
+    width: 220px;
     max-width: 100%;
     overflow: hidden;
     border-radius: 13px;
